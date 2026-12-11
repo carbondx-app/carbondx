@@ -24,7 +24,7 @@ These are early test builds. The Windows build is the one in daily use; the Linu
 
 There is no installer: unpack the file and start `carbondx`. The builds are not signed yet, so your system may warn you the first time.
 
-- **Windows:** if SmartScreen appears, choose *More info*, then *Run anyway*.
+- **Windows:** if SmartScreen appears, choose *More info*, then *Run anyway*. On some Windows 11 computers Smart App Control blocks carbondx instead ("could not verify its publisher"). It has no exception for a single program, so carbondx will not start there until there is a signed build.
 - **Linux:** run `./carbondx` in the unpacked folder. It needs a graphics driver with Vulkan support.
 - **macOS:** run `xattr -d com.apple.quarantine carbondx` in the unpacked folder once, then `./carbondx`.
 
