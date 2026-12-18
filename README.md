@@ -1,10 +1,30 @@
-# carbondx
+<p align="center">
+  <a href="https://carbondx.app/"><img src="assets/splash.jpg" alt="carbondx: built for speed and clarity" width="820"></a>
+</p>
 
-A fast, GPU-accelerated DICOM viewer for teaching and research, for Windows, Linux and macOS.
+<p align="center">
+  A fast, GPU-accelerated DICOM viewer for teaching and research, for Windows, Linux and macOS.
+</p>
 
+<p align="center">
+  <a href="https://github.com/carbondx-app/carbondx/releases"><b>Download</b></a> ·
+  <a href="https://carbondx.app/">Website and live demo</a> ·
+  <a href="https://feedback.carbondx.app/">Feedback and ideas</a>
+</p>
+
+> [!WARNING]
 > **Not for diagnostic use.** carbondx is not a medical device. Do not use it for diagnosis, treatment decisions or any other clinical decision about a patient.
 
-Website: [carbondx.app](https://carbondx.app/)
+<table>
+  <tr>
+    <td width="50%"><a href="assets/mpr.webp"><img src="assets/mpr.webp" alt="MPR of a head CT angiography with a 25 mm MIP slab"></a></td>
+    <td width="50%"><a href="assets/bookmark.webp"><img src="assets/bookmark.webp" alt="CT of the head in three planes, with a bookmark named L Frontal Horn in the panel on the right"></a></td>
+  </tr>
+  <tr>
+    <td>MPR with plane rotation and a 25 mm MIP slab</td>
+    <td>Bookmarks that bring back the planes, slab and layout</td>
+  </tr>
+</table>
 
 ## Download
 
@@ -22,22 +42,25 @@ These are early test builds. The Windows build is the one in daily use; the Linu
 
 ## Install
 
-There is no installer: unpack the file and start `carbondx`. The builds are not signed yet, so your system may warn you the first time.
+There is no installer: unpack the file and start carbondx. The builds are not signed yet, so your system may warn you the first time.
 
 - **Windows:** if SmartScreen appears, choose *More info*, then *Run anyway*. On some Windows 11 computers Smart App Control blocks carbondx instead ("could not verify its publisher"). It has no exception for a single program, so carbondx will not start there until there is a signed build.
-- **Linux:** run `./carbondx` in the unpacked folder. It needs a graphics driver with Vulkan support.
-- **macOS:** run `xattr -d com.apple.quarantine carbondx` in the unpacked folder once, then `./carbondx`.
+- **Linux:** run `./carbondx` in the unpacked folder. It needs a graphics driver with Vulkan support. For the taskbar icon and an entry in the applications menu, run `./add-to-menu.sh` once; `./add-to-menu.sh --remove` takes the entry away.
+- **macOS:** move `carbondx.app` to Applications and open it. macOS blocks it the first time. Choose *Done*, not *Move to Trash*, then open *System Settings > Privacy & Security*, scroll to *Security* and choose *Open Anyway*. The button is there for about an hour after the try.
 
 Only do this for files from this page. To check a download, compare its SHA-256 value with `SHA256SUMS.txt` in the same release.
 
 ## What it does
 
-- Opens DICOM files, folders and ZIP archives.
-- MPR (axial, coronal and sagittal) with a crosshair, plane rotation and thick slabs (average, maximum and minimum intensity).
-- Grid layouts with synchronised scrolling and reference lines.
-- Length and ellipse measurements, named annotations and bookmarks.
+- Opens DICOM files, folders and ZIP archives, including large series with bounded memory.
+- MPR (axial, coronal and sagittal) with a crosshair, plane rotation and thick slabs (average, maximum and minimum intensity), including tilted and unevenly spaced scans.
+- Grid layouts up to 8 × 4 (`Ctrl+click` to add series) with synchronised scrolling and reference lines; several viewing stages per session.
+- Hanging protocols: layouts that open a study the way you set them up, with a visual editor.
+- Local Library: import or link studies, tag them and group them in collections.
+- Window presets, custom window and box windowing (`Alt` + middle drag).
+- Editable measurements with undo/redo: length, angle, Cobb angle (up to 180°, across parallel slices), ellipse, rectangle and freehand regions, pixel value probe, named annotations and bookmarks saved per study.
 - Teaching mode, which hides patient details in the viewer.
-- Key and mouse bindings you can change.
+- Portable mode (`carbondx.portable` beside the program) and key/mouse bindings you can change.
 
 ## Feature requests and suggestions
 
@@ -54,3 +77,5 @@ carbondx sends no data anywhere and has no telemetry. Images stay on your comput
 Free for research and teaching, no warranty, no redistribution: please send others to this page instead of passing files on. The full terms are in `LICENSE.txt` in each download.
 
 carbondx contains open-source components. Their licences are in `THIRD-PARTY.txt` in each download. This software is based in part on the work of the Independent JPEG Group.
+
+Screenshot images: [Anonymized CT and CT Angiography Imaging Dataset](https://doi.org/10.17632/9wv3fkxstx.1), Xuming Wang, Mendeley Data, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), shown in carbondx.
