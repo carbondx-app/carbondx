@@ -86,7 +86,7 @@ Feature requests, suggestions and bug reports are welcome at [feedback.carbondx.
 
 ## Privacy
 
-carbondx sends no data anywhere and has no telemetry. Images stay on your computer. Links in the Help menu open in your browser.
+carbondx sends no data anywhere and has no telemetry. Images stay on your computer. **Load Demo Study** downloads a public example study from GitHub, only when you ask for it. Links in the Help menu open in your browser.
 
 **Leave patient information out of feedback and screenshots.** They are public.
 
