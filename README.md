@@ -16,19 +16,19 @@
 > **Not for diagnostic use.** carbondx is not a medical device. Do not use it for diagnosis, treatment decisions or any other clinical decision about a patient.
 
 <p align="center">
-  <a href="assets/vr.webp"><img src="assets/vr.webp" alt="CT angiography of the head: axial, coronal and sagittal planes above a 3D volume rendering of a large aneurysm, cut with a sphere around the crosshair" width="820"></a>
+  <a href="assets/vr.webp"><img src="assets/vr.webp" alt="CT angiography of the head: a 20 mm MIP slab with a named length measurement of an aneurysm on the left, three planes and a 3D volume rendering of the same aneurysm on the right, and a list of saved bookmarks" width="820"></a>
   <br>
-  3D volume rendering beside the three planes, cut with a sphere around the crosshair (coming in the next build)
+  A 20 mm MIP slab beside three planes and a 3D volume rendering, with bookmarks of each view
 </p>
 
 <table>
   <tr>
-    <td width="50%"><a href="assets/mpr.webp"><img src="assets/mpr.webp" alt="MPR of a head CT angiography with a 25 mm MIP slab"></a></td>
-    <td width="50%"><a href="assets/spine-labels.webp"><img src="assets/spine-labels.webp" alt="CT of the neck in three planes with spine labels C2 to C6, the label C4/5 on the axial image and a line showing its level in the other planes"></a></td>
+    <td width="50%"><a href="assets/hanging-protocol.webp"><img src="assets/hanging-protocol.webp" alt="Eight series of one liver MR study in a grid of four by two, opened by a hanging protocol named Liver Review, with a named length measurement listed on the right"></a></td>
+    <td width="50%"><a href="assets/spine-labels.webp"><img src="assets/spine-labels.webp" alt="CT of the neck in three planes with spine labels C2 to C6, the label C3/4 on the axial image and a line showing its level in the other planes"></a></td>
   </tr>
   <tr>
-    <td>MPR with plane rotation and a 25 mm MIP slab</td>
-    <td>Spine labels in every plane, with the disc level on axial images (coming in the next build)</td>
+    <td>A hanging protocol that lays out the phases of a liver MR, with a named measurement</td>
+    <td>Spine labels in every plane, with the disc level on axial images</td>
   </tr>
 </table>
 
@@ -60,15 +60,25 @@ Only do this for files from this page. To check a download, compare its SHA-256 
 
 - Opens DICOM files, folders and ZIP archives, including large series with bounded memory.
 - MPR (axial, coronal and sagittal) with a crosshair, plane rotation and thick slabs (average, maximum and minimum intensity), including tilted and unevenly spaced scans.
-- 3D volume rendering and 3D MIP next to the planes, with presets, lighting, clipping and freehand sculpting (*next build*).
+- 3D volume rendering and 3D MIP next to the planes, with presets, lighting, clipping and freehand sculpting.
 - Grid layouts up to 8 × 4 (`Ctrl+click` to add series) with synchronised scrolling and reference lines; several viewing stages per session.
-- Hanging protocols: layouts that open a study the way you set them up, with a visual editor and reusable Series Types.
+- Hanging protocols: layouts that open a study the way you set them up, with a visual editor, reusable Series Types and separate matching rules per scanner or hospital.
+- The b values or phases of one series listed separately, and split into their own viewports with one command.
 - Local Library: import or link studies, search and tag them, group them in collections, and export anonymized copies.
 - Window presets, custom window and box windowing (`Alt` + middle drag).
-- Editable measurements with undo/redo: length, angle, Cobb angle (up to 180°, across parallel slices), ellipse, rectangle and freehand regions, pixel value probe, named annotations and bookmarks saved per study.
-- Spine labels that show in every series of the study with the same frame of reference (*next build*).
-- Teaching mode, which hides patient details in the viewer.
+- Editable measurements with undo/redo: length, angle, Cobb angle (up to 180°, across parallel slices), ellipse, rectangle and freehand regions, pixel value probe, arrows and text notes. Annotations can be named, and are saved per study.
+- Spine labels from C1 to S1 that show in every series of the study with the same frame of reference.
+- Bookmarks that save a whole layout with its MPR and 3D views.
+- Teaching mode, which hides patient details in the viewer, and a hide-area tool that covers text burnt into the images.
 - Portable mode (`carbondx.portable` beside the program) and key/mouse bindings you can change.
+
+### In development
+
+No dates yet. [Vote](https://feedback.carbondx.app/) for what you need first.
+
+- **Time-intensity curves:** the signal of a region over time in a dynamic series.
+- **Image fusion:** one series in colour over another, for example PET over CT or MR.
+- **Registration:** lining up two studies of the same patient, so that they scroll through the same anatomy.
 
 ## Feature requests and suggestions
 
@@ -88,5 +98,5 @@ carbondx contains open-source components. Their licences are in `THIRD-PARTY.txt
 
 ## Image credits
 
-- 3D view and spine labels: case 105 of [Open dataset of annotated DICOM images of head CTA for intracranial aneurysm detection](https://doi.org/10.5281/zenodo.15697196), Blagosklonova E. et al., Zenodo, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), rendered in carbondx. Article: [Data 2026, 11(4), 74](https://doi.org/10.3390/data11040074).
-- MPR: [Anonymized CT and CT Angiography Imaging Dataset](https://doi.org/10.17632/9wv3fkxstx.1), Xuming Wang, Mendeley Data, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), shown in carbondx.
+- 3D view, MIP slab and spine labels: case 105 of [Open dataset of annotated DICOM images of head CTA for intracranial aneurysm detection](https://doi.org/10.5281/zenodo.15697196), Blagosklonova E. et al., Zenodo, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), rendered in carbondx. Article: [Data 2026, 11(4), 74](https://doi.org/10.3390/data11040074).
+- Liver MR: [The MATCH Screening Trial (EAY131)](https://doi.org/10.7937/c5ke-yx42), The ECOG-ACRIN Cancer Research Group, version 1, 2026, The Cancer Imaging Archive, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), shown in carbondx.
