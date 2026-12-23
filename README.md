@@ -26,11 +26,11 @@
 <table>
   <tr>
     <td width="50%"><a href="assets/mpr.webp"><img src="assets/mpr.webp" alt="MPR of a head CT angiography with a 25 mm MIP slab"></a></td>
-    <td width="50%"><a href="assets/bookmark.webp"><img src="assets/bookmark.webp" alt="CT of the head in three planes, with a bookmark named L Frontal Horn in the panel on the right"></a></td>
+    <td width="50%"><a href="assets/spine-labels.webp"><img src="assets/spine-labels.webp" alt="CT of the neck in three planes with spine labels C2 to C6, and the label C4/5 on the axial image"></a></td>
   </tr>
   <tr>
     <td>MPR with plane rotation and a 25 mm MIP slab</td>
-    <td>Bookmarks that bring back the planes, slab and layout</td>
+    <td>Spine labels in every plane, with the disc level on axial images (coming in the next build)<br><sub>Image data: Blagosklonova E. et al., Data 2026, 11(4), 74, <a href="https://doi.org/10.3390/data11040074">doi:10.3390/data11040074</a>; dataset <a href="https://doi.org/10.5281/zenodo.15697196">doi:10.5281/zenodo.15697196</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Rendered in carbondx.</sub></td>
   </tr>
 </table>
 
@@ -90,5 +90,5 @@ carbondx contains open-source components. Their licences are in `THIRD-PARTY.txt
 
 Screenshot images:
 
-- 3D view: case 105 of [Open dataset of annotated DICOM images of head CTA for intracranial aneurysm detection](https://doi.org/10.5281/zenodo.15697196), Blagosklonova E. et al., Zenodo, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), rendered in carbondx. Article: [Data 2026, 11(4), 74](https://doi.org/10.3390/data11040074).
-- MPR and bookmarks: [Anonymized CT and CT Angiography Imaging Dataset](https://doi.org/10.17632/9wv3fkxstx.1), Xuming Wang, Mendeley Data, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), shown in carbondx.
+- 3D view and spine labels: case 105 of [Open dataset of annotated DICOM images of head CTA for intracranial aneurysm detection](https://doi.org/10.5281/zenodo.15697196), Blagosklonova E. et al., Zenodo, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), rendered in carbondx. Article: [Data 2026, 11(4), 74](https://doi.org/10.3390/data11040074).
+- MPR: [Anonymized CT and CT Angiography Imaging Dataset](https://doi.org/10.17632/9wv3fkxstx.1), Xuming Wang, Mendeley Data, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), shown in carbondx.
