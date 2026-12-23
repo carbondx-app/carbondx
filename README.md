@@ -24,7 +24,7 @@
 <table>
   <tr>
     <td width="50%"><a href="assets/mpr.webp"><img src="assets/mpr.webp" alt="MPR of a head CT angiography with a 25 mm MIP slab"></a></td>
-    <td width="50%"><a href="assets/spine-labels.webp"><img src="assets/spine-labels.webp" alt="CT of the neck in three planes with spine labels C2 to C6, and the label C4/5 on the axial image"></a></td>
+    <td width="50%"><a href="assets/spine-labels.webp"><img src="assets/spine-labels.webp" alt="CT of the neck in three planes with spine labels C2 to C6, the label C4/5 on the axial image and a line showing its level in the other planes"></a></td>
   </tr>
   <tr>
     <td>MPR with plane rotation and a 25 mm MIP slab</td>
