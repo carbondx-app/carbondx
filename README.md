@@ -63,12 +63,19 @@ Only do this for files from this page. To check a download, compare its SHA-256 
 - 3D volume rendering and 3D MIP next to the planes, with presets, lighting, clipping and freehand sculpting.
 - Grid layouts up to 8 × 4 (`Ctrl+click` to add series) with synchronised scrolling and reference lines; several viewing stages per session.
 - Hanging protocols: layouts that open a study the way you set them up, with a visual editor, reusable Series Types and separate matching rules per scanner or hospital.
+- Registration: lines up two or more studies of the same patient, so that they scroll through the same anatomy. Heads are matched automatically (CT with CT, CT with MR), other regions round the place you point at, or by points you set. A doubtful match is marked and never linked without asking.
+- Image fusion: one series in colour over another, for example PET on CT or DWI on T2, in single stacks and in MPR.
+- Time-intensity curves: the signal of a region through the phases of a dynamic series, as a chart and a table, saved as CSV, PNG or DICOM.
 - The b values or phases of one series listed separately, and split into their own viewports with one command.
-- Local Library: import or link studies, search and tag them, group them in collections, and export anonymized copies.
+- Local Library: import or link studies, search and tag them, group them in collections, and export anonymized copies. Watch folders bring new studies in by themselves.
+- PACS: search, download, receive and send studies over DICOMweb and the classic DICOM protocol. Tested with Orthanc and dcm4chee only, not yet with a commercial PACS.
 - Window presets, custom window and box windowing (`Alt` + middle drag).
 - Editable measurements with undo/redo: length, angle, Cobb angle (up to 180°, across parallel slices), ellipse, rectangle and freehand regions, pixel value probe, arrows and text notes. Annotations can be named, and are saved per study.
 - Spine labels from C1 to S1 that show in every series of the study with the same frame of reference.
 - Bookmarks that save a whole layout with its MPR and 3D views.
+- Export of a view, a region or the whole layout as PNG or JPEG, and of a series as an animated GIF or numbered PNG files. Patient details stay out unless you tick them.
+- Cine playback and a loupe.
+- **Hide CT Table** in slabs and 3D views.
 - Teaching mode, which hides patient details in the viewer, and a hide-area tool that covers text burnt into the images.
 - Portable mode (`carbondx.portable` beside the program) and key/mouse bindings you can change.
 
@@ -76,9 +83,9 @@ Only do this for files from this page. To check a download, compare its SHA-256 
 
 No dates yet. [Vote](https://feedback.carbondx.app/) for what you need first.
 
-- **Time-intensity curves:** the signal of a region over time in a dynamic series.
-- **Image fusion:** one series in colour over another, for example PET over CT or MR.
-- **Registration:** lining up two studies of the same patient, so that they scroll through the same anatomy.
+- **Key images,** overlays stored in DICOM files, structured reports and PDF documents.
+- **Several monitors,** and settings that move with you to another computer.
+- **Ready-made key and mouse bindings** for people who come from another viewer.
 
 ## Feature requests and suggestions
 
@@ -86,7 +93,14 @@ Feature requests, suggestions and bug reports are welcome at [feedback.carbondx.
 
 ## Privacy
 
-carbondx sends no data anywhere and has no telemetry. Images stay on your computer. **Load Demo Study** downloads a public example study from GitHub, only when you ask for it. Links in the Help menu open in your browser.
+carbondx has no telemetry, and images stay on your computer unless you send them. It uses the network only for what you set up or ask for:
+
+- **PACS:** searches go to the PACS you have added and selected. A study is sent only after you press **Send**. The listener that receives studies is off unless you turn it on or a download needs it.
+- **`carbondx://` links** are off until you turn them on, and carbondx asks before it downloads a file from the web.
+- **Load Demo Study** downloads a public example study from GitHub, only when you ask for it.
+- Links in the Help menu open in your browser.
+
+Studies downloaded from a PACS stay in a cache on your computer, with the patient data they contain, until they are removed for space or you clear the cache.
 
 **Leave patient information out of feedback and screenshots.** They are public.
 
